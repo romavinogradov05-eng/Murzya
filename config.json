@@ -1,0 +1,17 @@
+{
+  "discord_token": "MTQ2OTQ2NzgyMDYyNTc2MDM1Ng.GkGTyl.EV2N1k7HWj8nW1RaWtE6sgH9kL6qzQU_EIrOhw",
+  "ai_token": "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",
+  "bot_name": "Мурзя",
+  "default_auto_comments": true,
+  "default_ai_enabled": true,
+  "ai_provider": "openrouter",
+  "web_port": 5000,
+  "theme": "dark",
+  "admin_password": "admin123",
+  "webhook_url": "",
+  "enable_web_logs": false,
+  "personality_mode": "normal",
+  "toxicity_level": 10,
+  "bot_gender": "female",
+  "ai_enabled": true
+}
